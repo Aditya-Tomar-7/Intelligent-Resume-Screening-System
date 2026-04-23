@@ -1,0 +1,15 @@
+fastapi
+uvicorn
+python-multipart
+streamlit
+pdfplumber
+PyPDF2
+python-docx
+scikit-learn
+pandas
+numpy
+requests
+matplotlib
+spacy
+gensim
+torch
